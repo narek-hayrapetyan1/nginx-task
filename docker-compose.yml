@@ -1,0 +1,18 @@
+services:
+  backend:
+    build:
+      context: ./backend
+    container_name: backend-service
+    expose:
+      - "5000"
+
+  nginx:
+    build:
+      context: ./nginx
+    container_name: secure-nginx
+    ports:
+      - "80:80"
+      - "8443:443"
+      - "2222:2222"
+    depends_on:
+      - backend

@@ -1,0 +1,11 @@
+Port 2222
+
+PermitRootLogin no
+PasswordAuthentication no
+PubkeyAuthentication yes
+KbdInteractiveAuthentication no
+PermitEmptyPasswords no
+
+AuthorizedKeysFile .ssh/authorized_keys
+
+UsePAM no
